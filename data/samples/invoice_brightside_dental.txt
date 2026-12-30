@@ -1,0 +1,13 @@
+INVOICE #BD-20418
+From: Brightside Dental Group
+Invoice date: 2025-03-12
+Bill to: Alex Morgan
+
+Description                     Amount
+Routine cleaning and exam       $185.00
+X-rays (full series)            $120.00
+
+Total due: $305.00
+
+Payment terms: Net 30. A late fee of 1.5% per month applies to balances unpaid after 2025-04-11.
+Questions? Call 555-0142 or email billing@brightside-dental.example.
