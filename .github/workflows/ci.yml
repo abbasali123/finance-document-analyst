@@ -19,7 +19,7 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install -e ".[dev]"
       - run: ruff check . && ruff format --check .
-      - run: pytest -q --cov=finance
+      - run: pytest -q --cov=finance_analyst
         env: {DEMO_MODE: "true"}
       - name: Migrations apply and roll back on PostgreSQL
         env: {DATABASE_URL: "postgresql+psycopg://finance:finance@localhost:5432/finance"}
